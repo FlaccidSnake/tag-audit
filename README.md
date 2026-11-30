@@ -5,6 +5,8 @@ I needed a way to quickly see which tags were used in a selection of notes, and 
 
 Specifically this was to see which notes in added:1 were already tagged, and which still needed processing. Also useful for checking if I accidentally put incorrectly tagged cards in the wrong deck, or when bulk tagging I had tagged some notes twice with different topics (it happens sometimes when selecting multiple notes from a list, I use the mark function to distinguish processed notes but accidents happen).
 
+Adding the 'Include' mode was based on a scenario where I was narrowing down the notes to a book_chapter_tag, then I wanted to jump to just one topic_tag within that selection and had no way to do it quickly.
+
 ## Features
 
 - **Visual Tag Summary**: Displays all tags across your selected notes, sorted alphabetically with note counts.
