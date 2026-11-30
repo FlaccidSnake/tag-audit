@@ -27,7 +27,7 @@ Open **Tools** > **Add-ons**, select **Tag Audit**, and click **Config** to cust
 
 ## Changelog
 
-### 2.0.0
+### 1.1.0
 - Added **Exclude mode / Include mode** toggle to either filter out or isolate notes containing clicked tags.
 - Added support for setting a custom keyboard shortcut.
 - Added a graphical configuration dialog.
