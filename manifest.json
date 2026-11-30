@@ -1,7 +1,9 @@
 {
-    "package": "tag_audit",
     "name": "Tag Audit",
-    "conflicts": [],
-    "mod": 0,
-    "homepage": "https://github.com/FlaccidSnake/tag-audit"
+    "package": "tag_audit",
+    "author": "FlaccidSnake",
+    "homepage": "https://github.com/FlaccidSnake/tag-audit",
+    "version": "2.0.0",
+    "description": "Audit tool for quickly filtering out notes by tag in the browser window.",
+    "min_point_version": 45
 }

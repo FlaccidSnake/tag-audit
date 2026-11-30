@@ -1,3 +1,5 @@
 {
-    "abbreviate_tags": false
+    "abbreviate_tags": false,
+    "include_mode": false,
+    "shortcut": "Ctrl+Shift+T"
 }

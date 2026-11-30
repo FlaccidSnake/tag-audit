@@ -7,45 +7,30 @@ Specifically this was to see which notes in added:1 were already tagged, and whi
 
 ## Features
 
-* **Visual Tag Summary**: Instantly view all tags contained within your current selection, sorted alphabetically with their occurrence counts.
-* **Interactive Filtering**: Click any tag to "exclude" it. This automatically updates your browser search to filter out notes containing that tag, helping you narrow down selections efficiently.
-* **Smart Tag Abbreviation**: Toggle the "Abbreviate tags" checkbox to shorten long hierarchical tags (e.g., `Medical::Pathology::Cardiology` becomes `Medical::(...)::Cardiology`) for cleaner viewing.
+- **Visual Tag Summary**: Displays all tags across your selected notes, sorted alphabetically with note counts.
+- **Exclude & Include Filtering**: Click a tag to remove matching notes from your browser selection (**Exclude mode**), or toggle **Include mode** to keep only notes with that tag. Updates the browser search live.
+- **Smart Tag Abbreviation**: Toggle **Abbreviate tags** to shorten nested hierarchical tags (e.g., `Medical::Pathology::Cardiology` becomes `Medical::(...)::Cardiology`). Hover over any tag to see its full name.
+- **Custom Shortcut**: Rebind the default `Ctrl+Shift+T` shortcut to any key combination.
 
 ## Usage
 
-1.  Open the **Anki Browser**.
-2.  Select a group of cards/notes.
-3.  Go to **Notes** > **Tag Audit** in the top menu bar, or press the shortcut `Ctrl+Shift+T`.
-4.  The Tag Audit window will appear:
-    * **Click** a tag to exclude it from your current selection.
-    * **Check/Uncheck** "Abbreviate tags" at the top to toggle hierarchical shortening.
+1. Open the **Anki Browser** and select a group of cards/notes.
+2. Go to **Notes** > **Tag Audit**, or press `Ctrl+Shift+T` (default).
+3. In the Tag Audit window:
+   - Toggle between **Exclude mode** and **Include mode** at the top.
+   - Check or uncheck **Abbreviate tags** to toggle hierarchical shortening.
+   - Click any tag to filter the current browser selection.
 
 ## Configuration
 
-The addon automatically saves your preference for tag abbreviation.
+Open **Tools** > **Add-ons**, select **Tag Audit**, and click **Config** to customize your keyboard shortcut and default settings. Changes made to **Abbreviate tags** and **Exclude/Include mode** inside the popup are also saved automatically.
 
-# Tag Audit for Anki
+## Changelog
 
-## Use Case
-I needed a way to quickly see which tags were used in a selection of notes, and exclude notes which have certain tags.
+### 2.0.0
+- Added **Exclude mode / Include mode** toggle to either filter out or isolate notes containing clicked tags.
+- Added support for setting a custom keyboard shortcut.
+- Added a graphical configuration dialog.
 
-Specificaly this was to see which notes in added:1 were already tagged, and which still needed processing. Also useful for checking if I accidentally put incorrectly tagged cards in the wrong deck, or when bulk tagging I had tagged some notes twice with different topics (it happens sometimes when selecting multiple notes from a list, I use the mark function to distinguish processed notes but accidents happen).
-
-## Features
-
-* **Visual Tag Summary**: Instantly view all tags contained within your current selection, sorted alphabetically with their occurrence counts.
-* **Interactive Filtering**: Click any tag to "exclude" it. This automatically updates your browser search to filter out notes containing that tag, helping you narrow down selections efficiently.
-* **Smart Tag Abbreviation**: Toggle the "Abbreviate tags" checkbox to shorten long hierarchical tags (e.g., `Medical::Pathology::Cardiology` becomes `Medical::(...)::Cardiology`) for cleaner viewing.
-
-## Usage
-
-1.  Open the **Anki Browser**.
-2.  Select a group of cards/notes.
-3.  Go to **Notes** > **Tag Audit** in the top menu bar, or press the shortcut `Ctrl+Shift+T`.
-4.  The Tag Audit window will appear:
-    * **Click** a tag to exclude it from your current selection.
-    * **Check/Uncheck** "Abbreviate tags" at the top to toggle hierarchical shortening.
-
-## Configuration
-
-The addon automatically saves your preference for tag abbreviation.
+### 1.0.0
+- First release
